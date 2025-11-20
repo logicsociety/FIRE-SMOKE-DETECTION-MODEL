@@ -214,10 +214,4 @@ Special thanks to:
 * **Ultralytics** for YOLOv8
 * **Google Colab** for training environment
 
----
 
-If you want, I can also generate:
-✅ A professional **project banner**
-✅ A **LICENSE file**
-✅ A **folder structure** for your GitHub repo
-✅ A **short GitHub bio for Logic Society**
